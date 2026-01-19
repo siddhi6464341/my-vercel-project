@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-vercel-project/static/css/main.9afc8529.css",
+    "main.js": "/my-vercel-project/static/js/main.8e7124a4.js",
+    "static/js/453.d83d00a8.chunk.js": "/my-vercel-project/static/js/453.d83d00a8.chunk.js",
+    "index.html": "/my-vercel-project/index.html",
+    "main.9afc8529.css.map": "/my-vercel-project/static/css/main.9afc8529.css.map",
+    "main.8e7124a4.js.map": "/my-vercel-project/static/js/main.8e7124a4.js.map",
+    "453.d83d00a8.chunk.js.map": "/my-vercel-project/static/js/453.d83d00a8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9afc8529.css",
+    "static/js/main.8e7124a4.js"
+  ]
+}
